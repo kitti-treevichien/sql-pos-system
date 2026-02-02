@@ -15,8 +15,7 @@ The database was designed to support core POS functionalities such as product ma
   - DML (data manipulation)
 
 ## Technologies Used
-- SQL (SQLite)
-- SQLite Online / DB Browser
+- SQLite Online
 
 ## Notes
 This project demonstrates database design concepts including primary keys, foreign keys, and relationships between entities.
